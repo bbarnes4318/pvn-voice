@@ -1,5 +1,5 @@
 import type { NextRequest } from 'next/server';
-import { ImageResponse } from 'next/server';
+import { ImageResponse } from 'next/og';
 
 export const config = { runtime: 'edge' };
 export default function handler(_request: NextRequest) {
