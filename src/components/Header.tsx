@@ -11,6 +11,7 @@ const navItems = [
   ['Route Visibility', '/#platform'],
   ['Resellers', '/#resellers'],
   ['Pricing', '/pricing'],
+  ['Technology', '/technology'],
 ];
 
 const Header: React.FC = () => {
@@ -45,7 +46,7 @@ const Header: React.FC = () => {
             <Logo />
           </Link>
 
-          <nav className="hidden items-center gap-5 whitespace-nowrap xl:flex 2xl:gap-7" aria-label="Primary navigation">
+          <nav className="hidden items-center gap-3 whitespace-nowrap xl:flex 2xl:gap-5" aria-label="Primary navigation">
             {navItems.map(([label, href]) => (
               <Link
                 key={label}

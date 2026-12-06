@@ -44,6 +44,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-primary-300">Company</h3>
             <ul className="mt-5 space-y-3 text-sm text-primary-100">
+              <li><Link href="/technology" className="hover:text-secondary-300">Technology</Link></li>
               <li><Link href="/about-us" className="hover:text-secondary-300">About PVN</Link></li>
               <li><Link href="/contact-us" className="hover:text-secondary-300">Contact</Link></li>
               <li><Link href="/compliance" className="hover:text-secondary-300">Compliance</Link></li>
