@@ -1,5 +1,6 @@
 import React from 'react';
 import Head from 'next/head';
+import Link from 'next/link';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import StickyCallButton from '../components/StickyCallButton';
@@ -83,6 +84,12 @@ export default function Home() {
         <TrafficTestSection />
         <ResellerSection />
         <FaqSection />
+        <section className="border-t border-gray-200 bg-primary-950 py-12 text-white">
+          <div className="container-custom flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+            <div className="max-w-3xl"><p className="text-xs font-bold uppercase tracking-widest text-primary-200">PVN Technology</p><h2 className="mt-3 text-3xl font-bold">Beyond communications. A connected technology portfolio.</h2><p className="mt-3 text-primary-200">Explore Quantum OS powered by NetEnroll, Take Machine, conversational intelligence and our broader software development initiatives.</p></div>
+            <Link href="/technology" className="shrink-0 rounded-lg bg-white px-5 py-3 font-bold text-primary-950 hover:bg-primary-100">Explore our technology →</Link>
+          </div>
+        </section>
       </main>
       <Footer />
       <StickyCallButton />

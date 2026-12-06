@@ -57,6 +57,12 @@ export default function Sitemap() {
                       </Link>
                     </li>
                     <li>
+                      <Link href="/technology" className="text-gray-700 hover:text-primary-600 transition-colors flex items-center">
+                        <span className="w-2 h-2 bg-secondary-400 rounded-full mr-2"></span>
+                        Technology
+                      </Link>
+                    </li>
+                    <li>
                       <Link href="/contact-us" className="text-gray-700 hover:text-primary-600 transition-colors flex items-center">
                         <span className="w-2 h-2 bg-secondary-400 rounded-full mr-2"></span>
                         Contact Us
